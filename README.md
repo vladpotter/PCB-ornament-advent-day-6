@@ -21,3 +21,4 @@ NE55P $0.59
 50k ohm potentiometer $2.50
 
 Idk how accurate these prices are
+<img width="1470" height="696" alt="Screenshot 2026-12-20 at 2 49 36 PM" src="https://github.com/user-attachments/assets/a56e3cd9-3db3-4130-93c9-c82326934d63" />
